@@ -45,7 +45,7 @@ Kwok Tsui|Professor|kwok.tsui@uta.edu|Data science, data analytics
 Yuan Zhou|Associate Professor|yuan.zhou@uta.edu|Computer simulation, decision analytics
 Caroline Krejci|Associate Professor of Research||`},
 {uni:"KFUPM",dept:"Industrial and Systems Engineering",country:"Saudi Arabia",url:"https://ise.kfupm.edu.sa/people",tag:"closed",status:"Full scholarship, closed for 2027",
- note:"Thesis MS and PhD applications closed on 15 December 2026. Use the coming months to contact faculty before the next round. The department page gives usernames, shown here with the kfupm.edu.sa domain.",src:[["Faculty list","https://ise.kfupm.edu.sa/people"]],
+ note:"Thesis MS and PhD applications closed on 15 December 2026. The next round is not announced. The department page gives usernames, shown here with the kfupm.edu.sa domain.",src:[["Faculty list","https://ise.kfupm.edu.sa/people"]],
  f:`Yasser Almoghathawi|Associate Professor, Chairman|moghathawi@kfupm.edu.sa|Optimization, facility location, sequencing and scheduling
 Ahmed Attia|Associate Professor|amattia@kfupm.edu.sa|Supply chain modeling and optimization, inventory, production control, quality control
 Mohammad A. M. Abdel-Aal|Associate Professor|mabdelaal@kfupm.edu.sa|Supply chain modeling and design, production and inventory control, operations research
@@ -173,6 +173,98 @@ Bochen Jia|Associate Professor||
 Sang-Hwan Kim|Associate Professor||
 DeLean Tolbert Smith|Associate Professor||
 Areen Alsaid|Assistant Professor||
-Zheng Liu|Assistant Professor||`}
+Zheng Liu|Assistant Professor||`},
+{uni:"National Taiwan University of Science and Technology",dept:"Industrial Management",country:"Taiwan",url:"https://im-r.ntust.edu.tw/p/412-1014-10694.php?Lang=en",tag:"likely",status:"Aid for international students",note:"The department handbook has a section on financial aid for international graduate students. Read it for current amounts.",src:[["Handbook", "https://im-r.ntust.edu.tw/var/file/14/1014/img/3224/472241525.pdf"]],f:`Vincent F. Yu|Professor|vincent@mail.ntust.edu.tw|Operations research, logistics, soft computing, AI, energy system optimization
+Yu-Chung Tsao|Chair Professor|yctsao@mail.ntust.edu.tw|Decision-making, AI applications, supply chain, revenue management
+Kung-Jeng Wang|Distinguished Professor|kjwang@mail.ntust.edu.tw|Supply chain management, operations management, computational intelligence
+Tsai-Chi Kuo|Professor|tckuo@mail.ntust.edu.tw|Sustainable development, circular economy, smart manufacturing
+Renan S. Maglasang|Assistant Professor|renan@mail.ntust.edu.tw|Vehicle routing, metaheuristics, retail space allocation
+Shih-Hsien Tseng|Associate Professor|shtseng@mail.ntust.edu.tw|Lean manufacturing, quality engineering, design of experiments, simulation
+Fu-Kwun Wang|Distinguished Professor|fukwun@mail.ntust.edu.tw|Reliability, applied statistics, supply chain management
+Ren-Jieh Kuo|Distinguished Professor|rjkuo@mail.ntust.edu.tw|Data science, intelligent systems, operations management, global logistics
+Shih-Che Lo|Associate Professor|sclo@mail.ntust.edu.tw|AI, big data, sustainable logistics, operations research
+Robert Ruey-Huei Yeh|Distinguished Professor|hyeh@mail.ntust.edu.tw|Reliability and maintenance, warranty policy, quality management
+Ping-Chen Chang|Professor|pcchang@mail.ntust.edu.tw|Network reliability, operations management, quality management
+Shi-Woei Lin|Professor|shiwoei@mail.ntust.edu.tw|Risk analysis, decision analysis, game theory
+Chiang-Sheng Lee|Assistant Professor|cslee@mail.ntust.edu.tw|Optimization, inventory theory, facility location, queuing
+Po-Hsun Kuo|Assistant Professor|phkuo@mail.ntust.edu.tw|Material handling, warehousing, transportation, automation
+Shuo-Yan Chou|Distinguished Professor|sychou@mail.ntust.edu.tw|IoT, AI, big data, intelligent transportation, digital manufacturing
+Chao-Lung Yang|Professor, Chairman|clyang@mail.ntust.edu.tw|Data mining, machine learning, Industry 4.0
+Chiuhsiang Joe Lin|Distinguished Professor|cjoelin@mail.ntust.edu.tw|Ergonomics, biomechanics, human-machine interface
+Chia-Fen Chi|Distinguished Professor|chris@mail.ntust.edu.tw|Ergonomic design, root cause analysis, job analysis
+Cheng-Jhe Lin|Associate Professor|robert_cjlin@mail.ntust.edu.tw|Human-computer interaction, behavior modeling
+Eiji Mizutani|Associate Professor|eiji@mail.ntust.edu.tw|Dynamic programming, nonlinear optimization, machine learning
+Yuan-Yuan Liu|Assistant Professor|yyuan@mail.ntust.edu.tw|AI, stochastic optimization, process control
+Yu-Ling Hsu|Assistant Professor|yulinghsu@mail.ntust.edu.tw|Digital transformation, human-computer interaction, digital twins
+Loke Kar Seng|Assistant Professor||AI, computer vision, blockchain
+I-Pin Chang|Assistant Professor|ipin@mail.ntust.edu.tw|Data management, information security
+Timon Du|Professor|timon@mail.ntust.edu.tw|Business intelligence, e-commerce`},
+{uni:"National Taipei University of Technology",dept:"Industrial Engineering and Management",country:"Taiwan",url:"https://iem.ntut.edu.tw/p/412-1081-17321.php?Lang=en",tag:"unknown",status:"Funding not stated",note:"A broad industrial engineering department with strengths in decision analysis, scheduling, quality and ergonomics.",src:[],f:`Jiann-Haw Liou|Distinguished Professor|jhliou@ntut.edu.tw|Multi-objective decision analysis, supply chain management, risk, sustainable development
+Hsin-Wei Hsu|Associate Professor|hwhsu@ntut.edu.tw|Optimization, heuristics, fuzzy theory, sustainable supply chain management
+Zhen-Hua Che|Professor|zhche@ntut.edu.tw|Production management, supply chain management, multi-attribute decision methods
+I-Chen Lin|Associate Professor|iclin@ntut.edu.tw|Supply chain collaboration, revenue management, inventory management
+Kuo-Ching Ying|Distinguished Professor|kcying@ntut.edu.tw|Production scheduling
+Chen-Yang Cheng|Professor|cycheng@ntut.edu.tw|Computer-integrated manufacturing, production scheduling
+Pei-Fang Tsai|Associate Professor, Chairperson|ptsai@ntut.edu.tw|Optimization, simulation, production planning and scheduling
+Tzu-Yen Hong|Associate Professor|tyhong@ntut.edu.tw|Smart manufacturing, simulation optimization, production planning, AI
+Hendri Sutrisno|Assistant Professor|hendri@ntut.edu.tw|Large-scale optimization, machine learning, forecasting
+Shu-Kai Fan|Distinguished Professor|morrisfan@ntut.edu.tw|Process control, quality engineering, optimization, deep learning
+Chien-Yi Huang|Professor|jayhuang@ntut.edu.tw|Quality and reliability engineering, TRIZ
+Long-Sheng Chen|Professor|lschen@ntut.edu.tw|Six Sigma, quality engineering, data mining
+Kai-Ying Chen|Professor|kychen@ntut.edu.tw|Manufacturing automation, manufacturing execution systems
+You-Jin Park|Professor|yjpark@ntut.edu.tw|Statistics, operations research, data mining
+Fang-Chih Tien|Professor|fctien@ntut.edu.tw|Machine vision inspection, deep learning
+Hsieh-Ching Chen|Professor|imhcchen@ntut.edu.tw|Ergonomics, human interface
+Yu-Chi Lee|Associate Professor|yclee@ntut.edu.tw|Human factors engineering, labor safety
+Sheau-Farn Liang|Associate Professor|maxliang@ntut.edu.tw|Decision systems, human-computer interaction
+Rong-Ho Lin|Professor|rhlin@ntut.edu.tw|Operations decision analysis
+Chin-Ching Yin|Assistant Professor|yinchinching@ntut.edu.tw|Technology management, sustainable consumption`},
+{uni:"POSTECH",dept:"Industrial and Management Engineering",country:"South Korea",url:"https://ime.postech.ac.kr/en/?p=3778",tag:"unknown",status:"Funding not stated",note:"The page text did not include names, so each entry shows the lab and its professor's email. Open the page to see who leads it.",src:[],f:`Logistics Lab|Lab professor|bkim@postech.ac.kr|Logistics, vehicle routing, material handling, optimization, simulation
+Management Science and Optimization Lab|Lab professor|kblee@postech.ac.kr|Supply chain management, management science, combinatorial optimization
+Systems Integration and Innovation Lab|Lab professor|hcho@postech.ac.kr|Supply chain design, production and service systems, healthcare
+Computational Heuristics Lab|Lab professor|syc@postech.ac.kr|Mathematical programming, scheduling, service science
+Factory Intelligence Lab|Lab professor|dy.kim@postech.ac.kr|Smart factory, manufacturing systems
+Quality Systems Lab|Lab professor|kjk@postech.ac.kr|Quality engineering, product-service systems
+Stochastic Systems Lab|Lab professor|youngko@postech.ac.kr|Queueing theory, applied probability, optimization
+Ergonomic Design Technology Lab|Lab professor|hcyou@postech.ac.kr|Ergonomic product design, digital human modeling
+Analytics and Information Management Lab|Lab professor|mssong@postech.ac.kr|Data and process mining, business intelligence
+System Analytics and Economic Decision Science Lab|Lab professor|dgchoi@postech.ac.kr|System analytics, economic decision science, energy and sustainability
+Statistics and Data Science Lab|Lab professor|mchae@postech.ac.kr|Statistics, data science, machine learning
+Experience Design and Engineering Lab|Lab professor|shan@postech.ac.kr|Human-computer interaction, usability`},
+{uni:"KAIST",dept:"Industrial and Systems Engineering",country:"South Korea",url:"https://msslab.kaist.ac.kr/Professor/professor",tag:"unknown",status:"Funding not stated",note:"Partial list, taken from individual lab pages.",src:[["Applied statistics lab", "https://istat.kaist.ac.kr/professor"]],f:`Hyun-Jung Kim|Associate Professor|hyunjungkim@kaist.ac.kr|Semiconductor manufacturing automation, manufacturing and service systems
+Heeyoung Kim|Associate Professor|heeyoungkim@kaist.ac.kr|Applied statistics, machine learning, data science, quality engineering`},
+{uni:"Hiroshima University",dept:"Advanced Science and Engineering, Smart Innovation Program",country:"Japan",url:"https://seeds.office.hiroshima-u.ac.jp/profile/en.f09f5e0abee3916d520e17560c007669.html",tag:"unknown",status:"Funding not stated",note:"One close match found so far. MEXT is the usual funding route.",src:[],f:`Keisuke Nagasawa|Assistant Professor|nagasa-kei@hiroshima-u.ac.jp|Closed-loop supply chain network design, production and inventory management, logistics`},
+{uni:"Waseda University",dept:"Graduate School of Information, Production and Systems",country:"Japan",url:"https://www.waseda.jp/fsci/gips/lab-introduction-video",tag:"closed",status:"MEXT nomination, 2027 round closed",note:"The latest MEXT round, with six places for September 2027, closed on 24 December 2026.",src:[["2027 MEXT guidelines", "https://www.waseda.jp/fsci/gips/assets/uploads/2026/12/a33aef7cbe6a469e3be40cbc54b8de59.pdf"]],f:`Shigeru Fujimura|Professor|fujimura@waseda.jp|Production planning and scheduling, smart factory, supply chain management
+Masao Arakawa|Professor|Arakawa.masao@waseda.jp|Engineering design, production systems
+Kenji Hashimoto|Professor|kenji.hashimoto@waseda.jp|Mobile robotics, production systems`},
+{uni:"University of Toronto",dept:"Mechanical and Industrial Engineering",country:"Canada",url:"https://www.mie.utoronto.ca/faculty-staff/page/7/",tag:"unknown",status:"Funding not stated",note:"Partial list of the industrial engineering side. Highly competitive entry.",src:[["Healthcare engineering centre", "https://che.utoronto.ca/our-people/"]],f:`Dionne M. Aleman|Professor|dionne.aleman@utoronto.ca|Operations research, optimization, healthcare operations, machine learning
+Roy H. Kwon|Professor|rkwon@mie.utoronto.ca|Operations research, financial optimization, risk
+Scott Sanner|Professor|ssanner@mie.utoronto.ca|Data-driven decision making, machine learning
+Vahid Sarhangian|Associate Professor||Stochastic modelling and optimization, queueing, healthcare operations
+Isabelle Rao|Assistant Professor||Operations research
+Greg A. Jamieson|Professor|greg.jamieson@utoronto.ca|
+Myrtede Alfred|Assistant Professor|myrtede.alfred@utoronto.ca|`},
+{uni:"University of Missouri",dept:"Industrial and Systems Engineering",country:"USA",url:"https://engineering.missouri.edu/departments/ise/ise-faculty",tag:"unknown",status:"Funding not stated",note:"Department areas include supply chain analytics, optimization, transportation, quality, advanced manufacturing and human-technology interaction. The page does not match them to people.",src:[],f:`James Noble|Professor, Chair|noblej@missouri.edu|
+Sharan Srinivas|Associate Professor, Director of Graduate Studies|srinivassh@missouri.edu|
+Suchi Rajendran|Associate Professor|rajendrans@missouri.edu|
+Jung Hyup Kim|Associate Professor|kijung@missouri.edu|
+Chaoran Dou|Assistant Professor|chaorandou@missouri.edu|
+Hyeong Suk Na|Assistant Professor|hyeongsuk.na@missouri.edu|
+Yi Wang|Assistant Professor|yiwang@missouri.edu|`},
+{uni:"Iowa State University",dept:"Industrial and Manufacturing Systems Engineering",country:"USA",url:"https://www.imse.iastate.edu/",tag:"unknown",status:"Funding not stated",note:"Partial list. The full directory blocked automatic reading, so open the site.",src:[],f:`Matthew Frank|Professor, Department Chair||
+Cameron MacKenzie|Associate Professor||Decision analysis, disruption management, risk analysis, resource allocation
+Frank Peters|Associate Professor|fpeters@iastate.edu|
+Michael Dorneich|Faculty||Human factors, cognitive engineering, adaptive automation`},
+{uni:"University of Iowa",dept:"Industrial and Systems Engineering",country:"USA",url:"https://engineering.uiowa.edu/people/ise-people/industrial-and-systems-engineering-faculty",tag:"unknown",status:"Funding not stated",note:"Partial list. For graduate program questions, email Yuting Lu at yuting-lu@uiowa.edu.",src:[],f:`Yong Chen|Professor, Department Executive Officer||
+Andrew Kusiak|Professor||Intelligent manufacturing
+Jukrin Moon|Assistant Professor||
+Thomas Schnell|Faculty||`},
+{uni:"Politecnico di Milano",dept:"Management, Economics and Industrial Engineering",country:"Italy",url:"https://www.dig.polimi.it/",tag:"likely",status:"PhD calls through the year",note:"About 160 professors. Recent PhD topics covered decarbonized logistics, circular economy logistics, supply chain risk and human-machine work in production.",src:[["Recent PhD topic", "https://www.polimi.it/fileadmin/user_upload/dottorato/bandi/bandi_aggiuntivi/ciclo41/3_nov25/SCHEDA_5267_IG_DECARBONIZING_LOGISTICS_AND_SUPPLY_CHAINS.PDF"]],f:`Marco Melacini|Research director||Logistics, circular economy, warehousing
+Federico Caniato|Faculty||Supply chain design for sustainability and resilience, supply chain finance
+Antonella Moretto|Faculty||Supply chain management, sustainability, risk management
+Sara Perotti|Faculty||Sustainable logistics, energy efficiency in warehouses
+Elena Tappia|Faculty||Supply chain and logistics management`},
+{uni:"Linköping University",dept:"Production Economics; Communications and Transport Systems",country:"Sweden",url:"https://liu.se/en/work-at-liu",tag:"likely",status:"Salaried PhD jobs when advertised",note:"PhD places are jobs with a salary. A past advert was for quantitative logistics and sustainable supply chains.",src:[["Past logistics PhD advert", "https://liu.se/en/work-at-liu/vacancies/28191"]],f:`Helene Lidestam|Professor, Head of Production Economics|helene.lidestam@liu.se|Production economics`},
+{uni:"TU Darmstadt",dept:"Production and Supply Chain Management",country:"Germany",url:"https://phdfinder.com/2026/12/08/germany-phd-position-in-supply-chain-management-at-tu-darmstadt/",tag:"open",status:"Salaried PhD advertised",note:"Needs a master's and very good German. Closes 5 January 2027.",src:[],f:`Christoph Glock|Professor|glock@pscm.tu-darmstadt.de|Production and logistics modelling, optimization, supply chain management`}
 ];
 DEPTS.forEach(d=>d.f=d.f.split("\n").map(l=>{const [name,title,email,areas]=l.split("|");return {name,title,email,areas}}));

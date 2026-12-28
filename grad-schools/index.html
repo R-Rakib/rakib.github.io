@@ -13,15 +13,21 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
- <nav aria-label="Sections"><a href="#professors">Best matches</a><a href="#departments">Departments</a><a href="#funding">Funding</a><a href="#requirements">Requirements</a><a href="#costs">Costs</a><a href="#plan">Plan</a></nav>
+ <nav aria-label="Sections"><a href="#openings">Openings</a><a href="#timeline">My timeline</a><a href="#professors">Best matches</a><a href="#departments">Departments</a><a href="#funding">Funding</a><a href="#requirements">Requirements</a><a href="#costs">Costs</a></nav>
  <h1>Master’s and PhD places in industrial engineering</h1>
  <p class="lead"><span id="sum"></span> Every entry links to its source, and anything not confirmed says so.</p>
- <section aria-labelledby="wh">
-  <div class="whead"><h2 id="wh">When you can apply</h2><p class="key"><span class="k listed"></span>Published date <span class="k expected"></span>Expected from last round</p></div>
-  <div class="gantt" id="gantt" tabindex="0" role="region" aria-label="Application windows, 2027"></div>
+ <section id="openings" aria-labelledby="wh">
+  <div class="whead"><h2 id="wh">Latest openings and funding</h2><p class="key">Last checked <span id="nchecked"></span></p></div>
+  <div class="oc"><label>Level<select id="nl"><option value="">All</option><option value="master|MASc|MPhil|MS">Master’s</option><option value="PhD">PhD</option></select></label><label>Show<select id="ns"><option value="open">Open</option><option value="all">Open and closed</option></select></label></div>
+  <div id="news"></div>
  </section>
 </header>
 <main id="main">
+<section id="timeline"><h2>My timeline</h2>
+ <p>You decide what goes here. Add your own dates, or press “Add to my timeline” on any opening that has a published deadline.</p>
+ <form id="tf" class="controls"><label class="grow">What<input id="tt" required maxlength="90" placeholder="IELTS exam"></label><label>Start, if it runs over days<input id="ta" type="date"></label><label>Date<input id="tb" type="date" required></label><button id="ts">Add date</button><button type="button" id="tc" class="plain" hidden>Cancel edit</button></form>
+ <p id="tm" role="status"></p><div id="tl"></div>
+ <p id="tx" hidden><button type="button" id="ics" class="plain">Download for my calendar</button></p></section>
 <section id="professors">
  <h2>Best matches</h2>
  <p>Chosen for your research and sorted by closeness to your thesis, routing study and decision-making paper. Open a row for contact details and a draft email.</p>
@@ -43,7 +49,7 @@
  <label>Country<select id="dc"><option value="">All</option></select></label></div>
  <p id="dcount" role="status"></p><div id="depts"></div></section>
 <section id="funding"><h2>Scholarships and funding</h2><div id="funds"></div>
- <p class="small">Not checked for this version: DAAD (Germany), MEXT (Japan), Stipendium Hungaricum, Chevening, and the Swedish Institute scholarship. Look at their official sites before ruling them out.</p></section>
+</section>
 <section id="requirements"><h2>What each route asks for</h2>
  <div class="scroll"><table><thead><tr><th>Route</th><th>PhD without a master’s?</th><th>Tests</th><th>First move</th></tr></thead><tbody>
  <tr><th>USA</th><td>Often yes. RIT accepts a bachelor’s, and WVU prefers a master’s without requiring one.</td><td>English test. GRE depends on the program; WVU’s listing requires it.</td><td>Email a professor, then apply to the department.</td></tr>
@@ -51,6 +57,9 @@
  <tr><th>Australia</th><td>Possible with strong results and research. A research master’s is the safer entry.</td><td>English test. UNSW’s listing asks for marks above 80%.</td><td>Send a short research proposal to the supervisor.</td></tr>
  <tr><th>Europe</th><td>Rarely. Do the master’s first.</td><td>English test, set by each program.</td><td>Apply to the program, not to a person.</td></tr>
  <tr><th>Hong Kong</th><td>Possible. One PolyU supervisor accepts bachelor’s graduates.</td><td>Check PolyU’s English requirement.</td><td>Contact a supervisor, then apply with a proposal.</td></tr>
+ <tr><th>Hungary</th><td>No, a PhD needs a master’s. The master’s route is open.</td><td>English proof, or an English-taught last degree.</td><td>Apply online, and follow SHED’s notice for nomination.</td></tr>
+ <tr><th>Japan</th><td>Usually start with the master’s.</td><td>Waseda: IELTS 5.5 in each skill, or an English-taught degree.</td><td>Contact a professor, then ask about MEXT nomination.</td></tr>
+ <tr><th>Taiwan</th><td>Check each department.</td><td>Set by each university.</td><td>Email a professor and ask about scholarships.</td></tr>
  <tr><th>South Korea</th><td>No under the government scholarship. The master’s route is open.</td><td>No Korean needed to apply.</td><td>Choose the embassy or university track.</td></tr>
  <tr><th>Saudi Arabia</th><td>Yes, through KFUPM’s direct-entry PhD.</td><td>IELTS 6.5 for the PhD, 6.0 for the MS by thesis.</td><td>Apply online in the next round.</td></tr>
  </tbody></table></div>
@@ -63,12 +72,11 @@
  <div class="scroll"><table id="cost"><thead><tr><th>Item</th><th>Known figure</th><th>How many</th><th>Your cost, BDT</th></tr></thead><tbody></tbody><tfoot><tr><th colspan="3">Total</th><td id="total"></td></tr></tfoot></table></div>
  <p class="small">Regina tuition is reported at CAD 3,576 to 5,612 per semester for graduate programs. A funded PhD normally covers tuition, so test fees, application fees, visa costs and the first month’s living expenses are what you pay yourself.</p>
 </section>
-<section id="plan"><h2>Plan to April 2027</h2><ol id="steps"></ol></section>
 </main>
-<footer><p>Checked <span id="checked"></span>. Deadlines, stipends and job titles change, so open the linked page before you act on one.</p><p><a href="../">Back to portfolio</a></p></footer>
+<footer><p>Openings are checked weekly. Professors and requirements were last checked on <span id="checked"></span>. Deadlines, stipends and job titles change, so open the linked page before you act on one.</p><p><a href="../">Back to portfolio</a></p></footer>
 <dialog id="dlg" aria-labelledby="dt"><form method="dialog"><h2 id="dt"></h2><p class="small" id="dn"></p>
  <label>Applying for<select id="dp"><option value="a funded PhD">Funded PhD</option><option value="a research-based master's degree">Research master’s</option></select></label>
  <label>Subject<input id="ds"></label><label>Message<textarea id="db" rows="16"></textarea></label>
  <div class="row"><button type="button" id="copy">Copy email</button><button value="x" class="plain">Close</button><span id="cs" role="status"></span></div></form></dialog>
-<script src="data.js"></script><script src="departments.js"></script><script src="app.js"></script>
+<script src="data.js"></script><script src="news.js"></script><script src="departments.js"></script><script src="app.js"></script>
 </body></html>
