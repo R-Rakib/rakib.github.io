@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Graduate school planner</title>
+<meta name="description" content="Industrial engineering departments, professors, funding, deadlines and requirements for graduate study.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23212a63'/%3E%3Cpath d='M3 5h7M6 8h7M4 11h5' stroke='%23f2b632' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..750&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <nav aria-label="Sections"><a href="#professors">Best matches</a><a href="#departments">Departments</a><a href="#funding">Funding</a><a href="#requirements">Requirements</a><a href="#costs">Costs</a><a href="#plan">Plan</a></nav>
+ <h1>Master’s and PhD places in industrial engineering</h1>
+ <p class="lead"><span id="sum"></span> Every entry links to its source, and anything not confirmed says so.</p>
+ <section aria-labelledby="wh">
+  <div class="whead"><h2 id="wh">When you can apply</h2><p class="key"><span class="k listed"></span>Published date <span class="k expected"></span>Expected from last round</p></div>
+  <div class="gantt" id="gantt" tabindex="0" role="region" aria-label="Application windows, 2027"></div>
+ </section>
+</header>
+<main id="main">
+<section id="professors">
+ <h2>Best matches</h2>
+ <p>Chosen for your research and sorted by closeness to your thesis, routing study and decision-making paper. Open a row for contact details and a draft email.</p>
+ <div class="controls">
+  <label class="grow">Search<input id="q" type="search" placeholder="Try waste, garment or Canada"></label>
+  <label>Country<select id="fc"><option value="">All</option></select></label>
+  <label>Funding<select id="ff"><option value="">Any</option><option value="open">Advertised</option><option value="likely">Signalled</option><option value="unknown">Not stated</option></select></label>
+  <label>My status<select id="fs"><option value="">Any</option></select></label>
+  <button id="csv" type="button">Download CSV</button>
+ </div>
+ <p id="count" role="status"></p>
+ <div id="profs"></div>
+ <p class="small">Status and notes are saved only in this browser. Google Scholar and ResearchGate links open a name search unless a profile was confirmed.</p>
+</section>
+<section id="departments"><h2>Industrial engineering departments</h2>
+ <p>Faculty across the whole discipline, from each department’s own page. Filter by subject to look beyond supply chains. Blank areas mean the page did not list them.</p>
+ <div class="controls"><label class="grow">Search faculty<input id="dq" type="search" placeholder="Try quality, simulation or Auburn"></label>
+ <label>Subject<select id="dsu"><option value="">All subjects</option><option value="supply|logistic|inventor|transport">Supply chain and logistics</option><option value="operations research|optimi|mathematical|schedul|stochastic|decision">Optimization and decisions</option><option value="manufactur|machining|production">Manufacturing and production</option><option value="quality|lean|reliab|six sigma">Quality, lean and reliability</option><option value="human|ergonomic|safety|cognitive">Ergonomics and safety</option><option value="data|machine learning|\bAI\b|digital|IoT|simulation|computer vision">Data, AI and simulation</option><option value="engineering management|technology management|systems engineering|engineering and management">Engineering management</option></select></label>
+ <label>Country<select id="dc"><option value="">All</option></select></label></div>
+ <p id="dcount" role="status"></p><div id="depts"></div></section>
+<section id="funding"><h2>Scholarships and funding</h2><div id="funds"></div>
+ <p class="small">Not checked for this version: DAAD (Germany), MEXT (Japan), Stipendium Hungaricum, Chevening, and the Swedish Institute scholarship. Look at their official sites before ruling them out.</p></section>
+<section id="requirements"><h2>What each route asks for</h2>
+ <div class="scroll"><table><thead><tr><th>Route</th><th>PhD without a master’s?</th><th>Tests</th><th>First move</th></tr></thead><tbody>
+ <tr><th>USA</th><td>Often yes. RIT accepts a bachelor’s, and WVU prefers a master’s without requiring one.</td><td>English test. GRE depends on the program; WVU’s listing requires it.</td><td>Email a professor, then apply to the department.</td></tr>
+ <tr><th>Canada</th><td>Less common. Start with a research master’s (MASc).</td><td>Regina: IELTS 6.5. TOEFL iBT is given as 70 or 80 depending on the source.</td><td>Find a supervisor before you apply.</td></tr>
+ <tr><th>Australia</th><td>Possible with strong results and research. A research master’s is the safer entry.</td><td>English test. UNSW’s listing asks for marks above 80%.</td><td>Send a short research proposal to the supervisor.</td></tr>
+ <tr><th>Europe</th><td>Rarely. Do the master’s first.</td><td>English test, set by each program.</td><td>Apply to the program, not to a person.</td></tr>
+ <tr><th>Hong Kong</th><td>Possible. One PolyU supervisor accepts bachelor’s graduates.</td><td>Check PolyU’s English requirement.</td><td>Contact a supervisor, then apply with a proposal.</td></tr>
+ <tr><th>South Korea</th><td>No under the government scholarship. The master’s route is open.</td><td>No Korean needed to apply.</td><td>Choose the embassy or university track.</td></tr>
+ <tr><th>Saudi Arabia</th><td>Yes, through KFUPM’s direct-entry PhD.</td><td>IELTS 6.5 for the PhD, 6.0 for the MS by thesis.</td><td>Apply online in the next round.</td></tr>
+ </tbody></table></div>
+ <h3>Documents to prepare once</h3>
+ <ul class="docs"><li>Transcript, and a letter with your expected graduation date</li><li>Academic CV of two pages</li><li>Statement of purpose, edited for each program</li><li>Two or three referees who have agreed</li><li>English test result</li><li>Research proposal of one to two pages for Australia</li><li>Conference paper and thesis summary as PDFs</li><li>Passport valid for the whole application year</li></ul>
+ <div class="notice"><h3>US student visas</h3><p>Several recent guides say Bangladesh is not on the US entry-restriction list for F-1 student visas, and that interviews continue in Dhaka. At least one site claims the opposite. Confirm with the US Embassy in Dhaka before you pay any fees.</p><p class="small"><a href="https://niecbd.com/study-in-usa-from-bangladesh/">NIEC guide</a> <a href="https://international.unt.edu/international-students/immigration-updates.html">University of North Texas updates</a> <a href="https://bd.usembassy.gov/visas/">US Embassy Dhaka</a></p></div>
+</section>
+<section id="costs"><h2>Costs</h2>
+ <p>Only fees with a source are filled in. Enter the rest as you confirm them. Your numbers stay in this browser.</p>
+ <div class="scroll"><table id="cost"><thead><tr><th>Item</th><th>Known figure</th><th>How many</th><th>Your cost, BDT</th></tr></thead><tbody></tbody><tfoot><tr><th colspan="3">Total</th><td id="total"></td></tr></tfoot></table></div>
+ <p class="small">Regina tuition is reported at CAD 3,576 to 5,612 per semester for graduate programs. A funded PhD normally covers tuition, so test fees, application fees, visa costs and the first month’s living expenses are what you pay yourself.</p>
+</section>
+<section id="plan"><h2>Plan to April 2027</h2><ol id="steps"></ol></section>
+</main>
+<footer><p>Checked <span id="checked"></span>. Deadlines, stipends and job titles change, so open the linked page before you act on one.</p><p><a href="../">Back to portfolio</a></p></footer>
+<dialog id="dlg" aria-labelledby="dt"><form method="dialog"><h2 id="dt"></h2><p class="small" id="dn"></p>
+ <label>Applying for<select id="dp"><option value="a funded PhD">Funded PhD</option><option value="a research-based master's degree">Research master’s</option></select></label>
+ <label>Subject<input id="ds"></label><label>Message<textarea id="db" rows="16"></textarea></label>
+ <div class="row"><button type="button" id="copy">Copy email</button><button value="x" class="plain">Close</button><span id="cs" role="status"></span></div></form></dialog>
+<script src="data.js"></script><script src="departments.js"></script><script src="app.js"></script>
+</body></html>
